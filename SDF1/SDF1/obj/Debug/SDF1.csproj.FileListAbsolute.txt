@@ -1,0 +1,5 @@
+C:\Users\User\source\repos\SDF1\SDF1\obj\Debug\SDF1.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\SDF1\SDF1\obj\Debug\SDF1.Form1.resources
+C:\Users\User\source\repos\SDF1\SDF1\obj\Debug\SDF1.Properties.Resources.resources
+C:\Users\User\source\repos\SDF1\SDF1\obj\Debug\SDF1.csproj.GenerateResource.cache
+C:\Users\User\source\repos\SDF1\SDF1\obj\Debug\SDF1.csproj.CoreCompileInputs.cache
